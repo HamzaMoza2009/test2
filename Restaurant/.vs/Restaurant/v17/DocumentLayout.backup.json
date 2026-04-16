@@ -1,0 +1,398 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WEP-NVC\\Restaurant\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\controllers\\menuitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\controllers\\menuitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\repo\\categoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\repo\\categoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\models\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\models\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\repo\\menuitemrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\repo\\menuitemrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Res/True/SqlTable/dbo.Orders.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Res/True/SqlTable/dbo.MenuItems.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Res/True/SqlTable/dbo.Categorys.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\views\\menuitem\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\views\\menuitem\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\views\\menuitem\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\views\\menuitem\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\repo\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\repo\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\interfaces\\icategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\interfaces\\icategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\interfaces\\imenuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\interfaces\\imenuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\interfaces\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\interfaces\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|d:\\wep-nvc\\restaurant\\restaurant\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2827E735-2904-4C23-B6B2-244C1DBBE393}|Restaurant\\Restaurant.csproj|solutionrelative:restaurant\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 285,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "dbo.Orders.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Res/True/SqlTable/dbo.Orders.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Res/True/SqlTable/dbo.Orders.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-09T12:30:52.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "dbo.MenuItems.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Res/True/SqlTable/dbo.MenuItems.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Res/True/SqlTable/dbo.MenuItems.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-09T12:30:14.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "dbo.Categorys.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Res/True/SqlTable/dbo.Categorys.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Res/True/SqlTable/dbo.Categorys.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-09T12:29:25.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "Restaurant\\Views\\Category\\Create.cshtml",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "Restaurant\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T12:29:13.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Restaurant\\Views\\Category\\Index.cshtml",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Restaurant\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T12:27:39.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Views\\MenuItem\\Create.cshtml",
+              "RelativeDocumentMoniker": "Restaurant\\Views\\MenuItem\\Create.cshtml",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Views\\MenuItem\\Create.cshtml",
+              "RelativeToolTip": "Restaurant\\Views\\MenuItem\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T12:26:46.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Views\\MenuItem\\Index.cshtml",
+              "RelativeDocumentMoniker": "Restaurant\\Views\\MenuItem\\Index.cshtml",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Views\\MenuItem\\Index.cshtml",
+              "RelativeToolTip": "Restaurant\\Views\\MenuItem\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T12:25:58.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Views\\Order\\Create.cshtml",
+              "RelativeDocumentMoniker": "Restaurant\\Views\\Order\\Create.cshtml",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Views\\Order\\Create.cshtml",
+              "RelativeToolTip": "Restaurant\\Views\\Order\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T12:24:58.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "Restaurant\\Views\\Order\\Index.cshtml",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "Restaurant\\Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T12:24:16.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Restaurant\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T12:10:39.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuItemController.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Controllers\\MenuItemController.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Controllers\\MenuItemController.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Controllers\\MenuItemController.cs",
+              "RelativeToolTip": "Restaurant\\Controllers\\MenuItemController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T12:09:54.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Restaurant\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T12:09:20.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryRepo.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Repo\\CategoryRepo.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Repo\\CategoryRepo.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Repo\\CategoryRepo.cs",
+              "RelativeToolTip": "Restaurant\\Repo\\CategoryRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T11:05:19.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderViewModel.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Models\\OrderViewModel.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Models\\OrderViewModel.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Models\\OrderViewModel.cs",
+              "RelativeToolTip": "Restaurant\\Models\\OrderViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:49:42.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IOrder.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\interfaces\\IOrder.cs",
+              "RelativeDocumentMoniker": "Restaurant\\interfaces\\IOrder.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\interfaces\\IOrder.cs",
+              "RelativeToolTip": "Restaurant\\interfaces\\IOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:31:30.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IMenuItem.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\interfaces\\IMenuItem.cs",
+              "RelativeDocumentMoniker": "Restaurant\\interfaces\\IMenuItem.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\interfaces\\IMenuItem.cs",
+              "RelativeToolTip": "Restaurant\\interfaces\\IMenuItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:31:08.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ICategory.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\interfaces\\ICategory.cs",
+              "RelativeDocumentMoniker": "Restaurant\\interfaces\\ICategory.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\interfaces\\ICategory.cs",
+              "RelativeToolTip": "Restaurant\\interfaces\\ICategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:30:48.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderRepo.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Repo\\OrderRepo.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Repo\\OrderRepo.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Repo\\OrderRepo.cs",
+              "RelativeToolTip": "Restaurant\\Repo\\OrderRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:30:20.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MenuItemRepo.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Repo\\MenuItemRepo.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Repo\\MenuItemRepo.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Repo\\MenuItemRepo.cs",
+              "RelativeToolTip": "Restaurant\\Repo\\MenuItemRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:29:55.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Program.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Program.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Program.cs",
+              "RelativeToolTip": "Restaurant\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:58:15.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Models\\AppDbContext.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "Restaurant\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:51:43.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Models\\Order.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Models\\Order.cs",
+              "RelativeToolTip": "Restaurant\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:37:31.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MenuItem.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Models\\MenuItem.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Models\\MenuItem.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Models\\MenuItem.cs",
+              "RelativeToolTip": "Restaurant\\Models\\MenuItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:37:10.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Restaurant\\Models\\Category.cs",
+              "ToolTip": "D:\\WEP-NVC\\Restaurant\\Restaurant\\Models\\Category.cs",
+              "RelativeToolTip": "Restaurant\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:36:41.04Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
